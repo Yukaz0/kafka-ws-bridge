@@ -1,0 +1,29 @@
+# Web Framework
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+websockets==12.0
+
+# Confluent Kafka
+confluent-kafka==2.3.0
+
+# Serialization (fast)
+orjson==3.10.0
+
+# Settings / Config
+pydantic-settings==2.2.1
+pydantic==2.6.4
+python-dotenv==1.0.1
+
+# Async utilities
+anyio==4.3.0
+
+# Logging
+structlog==24.1.0
+
+# Monitoring (optional but recommended)
+prometheus-client==0.20.0
+
+# Testing
+pytest==8.1.1
+pytest-asyncio==0.23.6
+httpx==0.27.0
